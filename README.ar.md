@@ -100,7 +100,7 @@
 |--------|-------|
 | أمثلة موثّقة | **24** |
 | اختيار تحريري | **4** |
-| تاريخ التوليد | **الخميس، 17 ديسمبر 2026 في 2:51:50 م UTC** |
+| تاريخ التوليد | **الخميس، 17 ديسمبر 2026 في 8:16:49 م UTC** |
 
 </div>
 
@@ -1537,6 +1537,6 @@ Change the style to futuristic Cyberpunk
 **[أرسل مثالًا موثّقًا](https://github.com/imaginevid-ai/Awesome-grok-imagine-video-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[ضع نجمة للمجموعة](https://github.com/imaginevid-ai/Awesome-grok-imagine-video-prompts-and-skills)**
 
-<sub>وُلّد من بيانات محلية مُدارة بالإصدارات في 2026-12-17T14:51:50.237Z</sub>
+<sub>وُلّد من بيانات محلية مُدارة بالإصدارات في 2026-12-17T20:16:49.421Z</sub>
 
 </div>
