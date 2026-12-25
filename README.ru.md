@@ -100,7 +100,7 @@
 |--------|-------|
 | Проверенные примеры | **24** |
 | Редакционный выбор | **4** |
-| Сгенерировано | **четверг, 24 декабря 2026 г. в 21:00:19 UTC** |
+| Сгенерировано | **пятница, 25 декабря 2026 г. в 04:39:25 UTC** |
 
 </div>
 
@@ -1521,6 +1521,6 @@ Change the style to futuristic Cyberpunk
 **[Отправить проверенный пример](https://github.com/imaginevid-ai/Awesome-grok-imagine-video-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Поставить звезду коллекции](https://github.com/imaginevid-ai/Awesome-grok-imagine-video-prompts-and-skills)**
 
-<sub>Сгенерировано из версионируемых локальных данных 2026-12-24T21:00:19.735Z</sub>
+<sub>Сгенерировано из версионируемых локальных данных 2026-12-25T04:39:25.979Z</sub>
 
 </div>
